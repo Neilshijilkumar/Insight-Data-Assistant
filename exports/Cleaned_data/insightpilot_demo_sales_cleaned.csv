@@ -1,0 +1,35 @@
+order_id,region,category,product,quantity,unit_price,sales,channel,order_date
+101,Kerala,Electronics,Laptop,3.0,65000.0,195000.0,Online,2026-01-05
+102,Karnataka,Electronics,Phone,5.0,28000.0,140000.0,Online,2026-01-08
+103,Tamil Nadu,Furniture,Office Chair,8.0,7500.0,60000.0,Retail,2026-01-12
+104,Kerala,Electronics,Monitor,4.0,18000.0,72000.0,Online,2026-01-18
+105,Maharashtra,Accessories,Keyboard,12.0,2500.0,30000.0,Retail,2026-01-21
+106,Karnataka,Electronics,Laptop,2.0,72000.0,144000.0,Online,2026-02-03
+107,Kerala,Furniture,Desk,5.0,12000.0,60000.0,Retail,2026-02-07
+108,Delhi,Accessories,Mouse,20.0,1200.0,24000.0,Online,2026-02-11
+109,Tamil Nadu,Electronics,Phone,7.0,30000.0,210000.0,Online,2026-02-15
+110,Maharashtra,Furniture,Office Chair,6.0,8200.0,49200.0,Retail,2026-02-19
+111,Kerala,Electronics,Laptop,4.0,68000.0,272000.0,Online,2026-03-02
+112,Karnataka,Accessories,Keyboard,15.0,2600.0,39000.0,Retail,2026-03-05
+113,Delhi,Electronics,Monitor,3.0,19500.0,58500.0,Online,2026-03-09
+114,Kerala,Furniture,Desk,7.0,11500.0,80500.0,Retail,2026-03-14
+115,Maharashtra,Electronics,Phone,9.0,31000.0,279000.0,Online,2026-03-18
+116,Tamil Nadu,Accessories,Mouse,18.0,1100.0,19800.0,Retail,2026-03-22
+117,Karnataka,Electronics,Laptop,3.0,70000.0,210000.0,Online,2026-04-02
+118,Kerala,Furniture,Office Chair,10.0,7800.0,78000.0,Retail,2026-04-07
+119,Delhi,Electronics,Monitor,5.0,18500.0,92500.0,Online,2026-04-12
+120,Maharashtra,Accessories,Keyboard,11.0,2400.0,26400.0,Retail,2026-04-16
+121,Kerala,Electronics,Phone,6.0,29500.0,177000.0,Online,2026-04-21
+122,Karnataka,Furniture,Desk,4.0,12500.0,50000.0,Retail,2026-04-25
+123,Tamil Nadu,Electronics,Laptop,2.0,69000.0,138000.0,Online,2026-05-03
+124,Delhi,Accessories,Mouse,25.0,1150.0,28750.0,Retail,2026-05-08
+125,Maharashtra,Electronics,Phone,8.0,30500.0,244000.0,Online,2026-05-13
+126,Kerala,Furniture,Office Chair,9.0,8000.0,72000.0,Retail,2026-05-17
+127,Karnataka,Electronics,Monitor,4.0,19000.0,76000.0,Online,2026-05-22
+128,Tamil Nadu,Accessories,Keyboard,14.0,2550.0,35700.0,Retail,2026-05-28
+129,Delhi,Electronics,Laptop,3.0,73000.0,219000.0,Online,2026-06-04
+130,Maharashtra,Furniture,Desk,6.0,11800.0,70800.0,Retail,2026-06-09
+131,Kerala,Electronics,Phone,8.1875,29900.0,109456.45161290323,Online,2026-06-14
+132,Karnataka,Accessories,Mouse,22.0,25533.333333333332,109456.45161290323,Retail,2026-06-18
+133,Tamil Nadu,Electronics,Laptop,2.0,71000.0,142000.0,Online,2026-06-22
+134,Delhi,Furniture,Office Chair,8.1875,7900.0,109456.45161290323,Retail,2026-06-26
