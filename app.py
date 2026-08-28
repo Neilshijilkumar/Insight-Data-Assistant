@@ -309,7 +309,7 @@ footer {
 # HEADER
 # ==========================================================
 
-st.title("📊 InsightPilot AI")
+st.title("📊 Insight Data Assistant")
 
 st.caption(
     "AI-powered business intelligence copilot for automated "
