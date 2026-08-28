@@ -1,10 +1,10 @@
-# InsightPilot AI
+# Insight Data Assistant
 
 AI-Powered Business Intelligence Copilot
 
 ## Overview
 
-InsightPilot AI is a Streamlit-based application that helps users analyze datasets using automated data profiling, data cleaning, interactive visualizations, and Gemini-powered AI insights.
+Insight Data Assistant is a Streamlit-based application that helps users analyze datasets using automated data profiling, data cleaning, interactive visualizations, and Gemini-powered AI insights.
 
 ## Features
 
