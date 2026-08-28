@@ -318,7 +318,7 @@ st.caption(
 
 st.markdown(
     """
-Welcome to **InsightPilot AI**.
+Welcome to **Insight Data Assistant**.
 
 Upload a **CSV, Excel, or JSON dataset** to begin your analysis.
 
